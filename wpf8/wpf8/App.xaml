@@ -4,6 +4,16 @@
              xmlns:local="clr-namespace:wpf8"
              StartupUri="MainWindow.xaml">
     <Application.Resources>
-         
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="BtnColors.xaml"/>
+                <ResourceDictionary Source="BtnStyle.xaml"/>
+            </ResourceDictionary.MergedDictionaries>
+        </ResourceDictionary>
+        
+            
+
+        
     </Application.Resources>
+    
 </Application>

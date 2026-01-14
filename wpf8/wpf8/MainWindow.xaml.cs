@@ -17,11 +17,14 @@ namespace wpf8
     /// </summary>
     public partial class MainWindow : Window
     {
-        
+
         public MainWindow()
         {
             InitializeComponent();
-            MainFrame.Navigate(new ListPage());
+            this.DataContext = this;
+            MainFrame.Navigate(new Pages.LoginPage1());
+
+
         }
     }
 }

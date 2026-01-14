@@ -33,6 +33,7 @@
         <StackPanel Grid.Row="1">
             <Button Click="AddButton_Click" Content="Сохранить"/>
             <Button Click="BackButton_Click" Content="Назад"/>
-        </StackPanel>
+        </StackPanel>
+
     </Grid>
 </Page>
